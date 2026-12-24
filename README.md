@@ -1,40 +1,32 @@
-<h1 align="center">👾 ¿Arnau? 👾</h1>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Programador+de+jueguitos+%F0%9F%95%B9%EF%B8%8F;Bots%2C+idles+y+battle+royales;Insert+coin+to+continue...+%F0%9F%AA%99" alt="Typing SVG" />
-  </a>
+  <img src="./skyline.svg" width="100%" alt="Arnau · A pixel-art skyline at sunset, with a cat and a laptop on a rooftop">
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arnauuuuuu&label=PLAYERS%20JOINED&color=a855f7&style=for-the-badge" alt="visitas" />
-</p>
+# Hey, I’m Arnau 👾
 
----
+I make games, Discord bots, and desktop tools. I like building things you can watch in motion, from the numbers ticking up in an idle game to six coding agents working on the same project.
 
-### 🧰 Inventario
+## Featured project
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,python,nodejs,react,godot,discord,raspberrypi,git&perline=12" />
-</p>
+<a href="https://github.com/arnauuuuuu/unified"><img align="left" src="https://raw.githubusercontent.com/arnauuuuuu/unified/main/app/icons/128x128.png" width="66" height="66" alt="Unified icon"></a>
 
-### 📊 High scores
+**[Unified](https://github.com/arnauuuuuu/unified)** · Rust, Tauri & Preact
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arnauuuuuu&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnauuuuuu&layout=compact&theme=radical&hide_border=true" />
-</p>
+Run coding agents in parallel, replay their activity, and review each diff before it reaches your project.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=arnauuuuuu&theme=radical&hide_border=true" />
-</p>
+[See the dashboard](https://github.com/arnauuuuuu/unified#readme) · [Download for Windows, macOS or Linux](https://github.com/arnauuuuuu/unified/releases/latest)
 
-### 🐍 Boss final: mis contribuciones
+## Inventory
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/arnauuuuuu/arnauuuuuu/output/snake-dark.svg" alt="snake" />
-</p>
+**Games & bots**　Godot · Discord · Python · Node.js<br>
+**Apps & web**　Rust · Tauri · TypeScript · JavaScript · React · Preact<br>
+**Hardware**　Raspberry Pi
 
----
+## One more round
 
-<p align="center"><code>GAME OVER? Nah. Press START ▶</code></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arnauuuuuu/arnauuuuuu/output/snake-dark.svg">
+  <img width="100%" alt="A snake collecting squares from my GitHub contribution graph" src="https://raw.githubusercontent.com/arnauuuuuu/arnauuuuuu/output/snake.svg">
+</picture>
+
+<p align="center"><kbd>PRESS START</kbd> · <a href="https://github.com/arnauuuuuu?tab=repositories">Browse my repositories</a></p>
